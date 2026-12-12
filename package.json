@@ -1,6 +1,6 @@
 {
   "name": "@temmiland/react-expandable-grid",
-  "version": "1.1.10",
+  "version": "1.1.11",
   "description": "react-expandable-grid is a simple-to-use component designed to create grids with an expanding detail view.",
   "repository": {
     "type": "git",
